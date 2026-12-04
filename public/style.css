@@ -362,12 +362,15 @@ em {
 .stats .merge-day {
   display: inline-grid;
   grid-template-columns: 1fr auto 1fr;
-  align-items: center;
+  align-items: baseline;
+  font-family: 'Times New Roman', serif;
+  font-variant-numeric: lining-nums;
   column-gap: 6px;
   text-align: center;
   line-height: 1;
 }
 .stats .merge-day small {
+  transform: translateY(-2px);
   margin: 0;
   line-height: 1;
 }
