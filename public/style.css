@@ -168,8 +168,9 @@ em {
   font-size: 24px;
 }
 .hero {
-  height: 850px;
-  min-height: 750px;
+  display: flex;
+  flex-direction: column;
+  min-height: 850px;
   position: relative;
   overflow: hidden;
   background: #07141d;
@@ -300,9 +301,10 @@ em {
   transform: rotate(45deg);
 }
 .scroll-hint {
-  position: absolute;
-  bottom: 40px;
-  left: 50%;
+  position: relative;
+  align-self: center;
+  margin-top: auto;
+  padding: 24px 0 40px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -351,8 +353,11 @@ em {
   color: #dec28e;
   font-weight: 400;
 }
-.stats small {
+.stats small,
+.stats > div:nth-child(3) > strong::first-letter {
   font: 16px SimSun;
+}
+.stats small {
   margin-left: 6px;
 }
 .stats span {
@@ -836,7 +841,7 @@ dialog::backdrop {
 }
 @media (min-width: 1600px) {
   .hero {
-    height: 920px;
+    min-height: 920px;
   }
   .hero-copy {
     padding-top: 190px;
@@ -936,8 +941,7 @@ dialog::backdrop {
     width: calc(100% - 40px);
   }
   .hero {
-    height: 790px;
-    min-height: 0;
+    min-height: 790px;
   }
   .hero-art {
     background-position: 67% center;
@@ -992,8 +996,9 @@ dialog::backdrop {
     bottom: 30px;
   }
   .scroll-hint {
-    left: 22px;
-    bottom: 25px;
+    align-self: flex-start;
+    margin-left: 22px;
+    padding-bottom: 25px;
     flex-direction: row;
     font-size: 8px;
   }
