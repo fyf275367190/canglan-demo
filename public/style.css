@@ -353,12 +353,23 @@ em {
   color: #dec28e;
   font-weight: 400;
 }
-.stats small,
-.stats > div:nth-child(3) > strong::first-letter {
+.stats small {
   font: 16px SimSun;
 }
 .stats small {
   margin-left: 6px;
+}
+.stats .merge-day {
+  display: inline-grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  column-gap: 6px;
+  text-align: center;
+  line-height: 1;
+}
+.stats .merge-day small {
+  margin: 0;
+  line-height: 1;
 }
 .stats span {
   font-size: 11px;
